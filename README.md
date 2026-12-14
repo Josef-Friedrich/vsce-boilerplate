@@ -1,19 +1,19 @@
 # vscode-extension-boilerplate
-A collection of boilerplate files and templates for Visual Studio Code Extension projects 
+A collection of boilerplate files and templates for Visual Studio Code Extension projects
 
 ## Publishing
 
-The [publishing workflow](.github/workflows/publish.yml) builds and publishes
-the extension when a stable version tag is pushed. Before the first release,
-configure a Trusted Publishing policy on the
-[Marketplace publisher management page](https://marketplace.visualstudio.com/manage):
+The [publishing workflow](.github/workflows/publish.yml) builds and
+publishes the extension when a stable version tag is pushed. Before the
+first release, configure a Trusted Publishing policy on the [Marketplace
+publisher management page](https://marketplace.visualstudio.com/manage):
 
-- Publisher: `JosefFriedrich`
-- Policy name: A descriptive name, such as Release workflow.
-- Repository owner: The exact GitHub organization or user login that owns the repository, such as `contoso`.
-- Repository: The repository name without the owner, such as `sample-extension`.
-- Workflow: The workflow filename under `.github/workflows`, such as `publish.yml`.
-- Environment: If the workflow uses a GitHub environment, enter its exact name, such as `production`. Otherwise, leave this field empty.
+- **Publisher:** `JosefFriedrich`
+- **Policy name:** A descriptive name, such as Release workflow.
+- **Repository owner:** The exact GitHub organization or user login that owns the repository, such as `contoso`.
+- **Repository:** The repository name without the owner, such as `sample-extension`.
+- **Workflow:** The workflow filename under `.github/workflows`, such as `publish.yml`.
+- **Environment:** If the workflow uses a GitHub environment, enter its exact name, such as `production`. Otherwise, leave this field empty.
 
 For a private repository, run the workflow within 48 hours after creating the
 policy to activate it. See Microsoft's
@@ -23,17 +23,17 @@ For each release, update and commit the version in `package.json` and
 `package-lock.json`, then create and push a matching tag, for example:
 
 ```sh
-git tag v0.2.0
+git tag -sa v0.2.0
 git push origin v0.2.0
 ```
 
-Only stable tags of the form `vX.Y.Z` are accepted; the tag must match the
-version in `package.json`. The workflow builds a VSIX and publishes it using
-OIDC. It does not run the full test suite.
+Only stable tags of the form `vX.Y.Z` are accepted; the tag must match
+the version in `package.json`. The workflow builds a VSIX and publishes
+it using OIDC. It does not run the full test suite.
 
-For local publishing, `npm run publish` invokes `vsce publish` for the version
-in `package.json` and requires an appropriate authentication method.
-Global Azure DevOps PATs were retired on December 1, 2026. The
+For local publishing, `npm run publish` invokes `vsce publish` for the
+version in `package.json` and requires an appropriate authentication
+method. Global Azure DevOps PATs were retired on December 1, 2026. The
 `vscode:prepublish` hook compiles the extension.
 
 ## License
