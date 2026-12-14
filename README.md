@@ -1,12 +1,18 @@
 # vscode-extension-boilerplate
-A collection of boilerplate files and templates for Visual Studio Code Extension projects
+
+A collection of boilerplate files and templates for Visual Studio Code
+Extension projects.
+
+## Selected documentation sites
+
+- [Extension Manifest](https://code.visualstudio.com/api/references/extension-manifest)
 
 ## Publishing
 
 The [publishing workflow](.github/workflows/publish.yml) builds and
 publishes the extension when a stable version tag is pushed. Before the
 first release, configure a Trusted Publishing policy on the [Marketplace
-publisher management page](https://marketplace.visualstudio.com/manage):
+publisher management page](https://marketplace.visualstudio.com/manage) [/manage/publishers/joseffriedrich/trustedpublishing](https://marketplace.visualstudio.com/manage/publishers/joseffriedrich/trustedpublishing):
 
 - **Publisher:** `JosefFriedrich`
 - **Policy name:** A descriptive name, such as Release workflow.
