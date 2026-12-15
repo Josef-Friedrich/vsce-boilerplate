@@ -3,9 +3,11 @@
 A collection of boilerplate files and templates for Visual Studio Code
 Extension projects.
 
-## Selected documentation sites
+## Official documentation
 
+- [API overview](https://code.visualstudio.com/api)
 - [Extension Manifest](https://code.visualstudio.com/api/references/extension-manifest)
+- [Webview API](https://code.visualstudio.com/api/extension-guides/webview)
 
 ## Publishing
 
